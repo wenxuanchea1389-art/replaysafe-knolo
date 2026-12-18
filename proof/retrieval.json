@@ -1,0 +1,30 @@
+{
+  "NETMINOR": {
+    "source": "skills/settled-value/SKILL.md",
+    "objectId": "sha256-45aa53f8d139c3ca87b1ab0eebc1a02dca0d597a7cb505824087282609fa3680",
+    "hitCount": 1,
+    "verifyPassed": true,
+    "alteredHitRejected": true
+  },
+  "WINDOWEDGE": {
+    "source": "skills/cutoff-review/SKILL.md",
+    "objectId": "sha256-a9829e91713db2936ce17b1a045ba46ed4c92b7aab0f66a1d190b2bb797ba4c6",
+    "hitCount": 1,
+    "verifyPassed": true,
+    "alteredHitRejected": true
+  },
+  "LINKBACK": {
+    "source": "skills/refund-link/SKILL.md",
+    "objectId": "sha256-4066f90d1a87ff1a1e504673f012d8355643bf7a84f999eac8c85d4a7e5a6085",
+    "hitCount": 1,
+    "verifyPassed": true,
+    "alteredHitRejected": true
+  },
+  "REPLAYKEY": {
+    "source": "skills/replay-control/SKILL.md",
+    "objectId": "sha256-2aaa0735c0eabcbfcd01f025845c1619eacf3e3667bce5360ec6c78080d94e3a",
+    "hitCount": 1,
+    "verifyPassed": true,
+    "alteredHitRejected": true
+  }
+}

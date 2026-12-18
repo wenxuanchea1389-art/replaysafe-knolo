@@ -1,0 +1,13 @@
+processor,account,event,when,kind,ref,face_ccy,face_minor,basis,settled_myr_minor,fee_myr_minor
+demo,north,R1,2026-08-01T02:00:00Z,refund,A,USD,500,gross,2100,90
+demo,north,A,2026-08-01T00:00:00+08:00,capture,,USD,10000,net,41800,1200
+demo,north,A,2026-08-01T00:00:00+08:00,capture,,USD,10000,net,41800,1200
+demo,south,A,2026-08-01T03:15:00Z,capture,,MYR,10000,gross,10000,400
+demo,north,C,2026-08-01T09:00:00Z,capture,,MYR,8000,gross,8000,0
+demo,north,C,2026-08-01T09:00:00Z,capture,,MYR,8100,gross,8100,0
+demo,north,R1,2026-08-01T02:00:00Z,refund,A,USD,500,gross,2100,90
+demo,north,P,2026-08-01T10:00:00Z,invoice,,EUR,7200,,,
+demo,north,U,2026-08-01T11:00:00Z,advance,,MYR,6000,gross,6000,0
+demo,east,R2,2026-08-01T08:00:00Z,refund,A,MYR,1500,gross,1500,0
+demo,south,D,2026-08-01T16:00:00Z,capture,,MYR,2000,gross,2000,0
+demo,south,E,2026-07-31T15:59:59Z,capture,,MYR,1000,gross,1000,0
